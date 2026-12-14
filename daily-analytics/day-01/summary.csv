@@ -1,0 +1,4 @@
+slot,orders,delivered,sales_inr,avg_basket_inr,cancelled_pct
+Evening,540,481,232476.0,483.32,10.93
+Morning,361,341,163625.0,479.84,5.54
+Afternoon,299,277,143043.0,516.4,7.36
